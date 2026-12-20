@@ -3,7 +3,7 @@
 Addis Digital Ekub Association, Merkato, Addis Ababa. Senior project implementation built from the
 approved documentation (`Web_Based_Equb_Managment_System_Full_Senior_Project_2018_E_C_2026.pdf`).
 
-**Stack (Section 1.6.2):** HTML, CSS and vanilla JavaScript (Fetch API) on the front end; Node.js with
+**Stack (Section 1.6.2):** React 18 single-page application (React Router, built with Vite, Fetch API) on the front end; Node.js with
 Express on the back end; MySQL (MariaDB in XAMPP) for storage; the Chapa payment gateway; node-cron for the Scheduler.
 
 ## Quick start (Windows + XAMPP)
@@ -13,17 +13,20 @@ Express on the back end; MySQL (MariaDB in XAMPP) for storage; the Chapa payment
    ```
    npm install
    npm run setup -- --admin-password "YourStrongPass1"
+   npm run build
    npm start
    ```
    `setup` generates `.env` with random secrets and creates the `ekub_db` database. It also creates
    the least-privilege `ekub_app` database account, applies the migrations and creates the first
-   Admin account.
+   Admin account. `build` compiles the React front end into `client/dist`, which the server serves.
 3. Open http://localhost:3000 and sign in as `admin`.
 
 | Command | Purpose |
 |---|---|
-| `npm start` | Start the server (applies pending migrations, registers Scheduler jobs) |
-| `npm run dev` | Start with auto-reload |
+| `npm run build` | Build the React front end into `client/dist` (run again after changing anything in `client/`) |
+| `npm start` | Start the server (applies pending migrations, registers Scheduler jobs) and serve the built front end |
+| `npm run dev` | Start the server with auto-reload |
+| `npm run dev:client` | Front-end development: Vite dev server on http://localhost:5173 with instant reload; API calls go to the server on port 3000 (run `npm run dev` too) |
 | `npm test` | Unit tests for the business rules and regression tests |
 | `npm run test:e2e` | End-to-end suite against a running server. **Destructive: scratch database only** (see `server/tests/e2e/README.md`) |
 | `npm run migrate` | Apply forward-only migrations and refresh grants |
@@ -80,7 +83,7 @@ Without these settings, emails are printed in the server console instead of bein
 ## Chapa
 
 `CHAPA_MODE=sandbox-sim` (the default) runs a local stand-in for the Chapa sandbox, so the whole flow
-works without keys or internet. The member is redirected to `/chapa-sandbox/checkout.html`. Paying there
+works without keys or internet. The member is redirected to `/chapa-sandbox/checkout`. Paying there
 sends a **signed `charge.success` webhook** to `/api/v1/webhooks/chapa`, verified with HMAC-SHA256 exactly
 as in live mode. Only the `x-chapa-signature` header (HMAC of the request body) is accepted. Chapa's legacy
 `Chapa-Signature` header is the same for every request, so it is ignored. After the signature check, every
@@ -98,6 +101,13 @@ To use the real gateway, set `CHAPA_MODE=live` with your Chapa test or live keys
 against Chapa's bank list and validates the account number format. Chapa does not publish an
 account-holder lookup for every bank.
 
+## Front end (React)
+
+The browser UI is a React single-page application in `client/`. React Router maps each URL to a page
+component; every page declares which roles may open it, and the server enforces the same roles on every API call.
+Old `.html` addresses (for example links in emails sent before the move to React) are redirected by the server to
+the new addresses, such as `/login.html` to `/login` and `/admin/group.html?id=5` to `/admin/groups/5`.
+
 ## Architecture
 
 Three tiers (Section 2.3.1). The application tier follows **routes -> controllers -> services -> repositories**
@@ -112,7 +122,13 @@ server/src/
   modules/
     auth members contracts groups rounds contributions chapa
     lottery payouts penalty blacklist reports audit scheduler
-public/                    four portals: /admin /officer /member /auditor
+client/                    React front end (Vite), one single-page app with four portals
+  index.html               page shell; public/theme.js applies the light/dark theme before first paint
+  src/main.jsx, App.jsx    entry point and routes (/admin /officer /auditor /member, public pages)
+  src/lib/                 api.js (JWT, idle timeout, downloads), format.js (ETB, EAT), hooks.js (data loading, forms)
+  src/components/          Shell (sidebar, top bar, role guard), ui (tables, cards, fields), dialogs, SignaturePad, PhotoPicker
+  src/pages/               public/, staff/, member/, shared/ - one component per screen
+  dist/                    production build served by Express (npm run build; not committed)
 locales/en.json            user-visible server strings
 ops/restore.md             backup restore runbook
 docs/traceability.csv      requirement -> implementation matrix
@@ -126,7 +142,7 @@ Key design points from the documentation:
 - **Immutability:** `audit_log` and `lottery_results` are insert-only for the application database account. Financial tables cannot be deleted from; this is enforced by grants and by triggers.
 - **Lottery:** the seed comes from `crypto.randomBytes(32)`. The winner index is derived from the seed by unbiased sampling, so an Auditor can recompute the SHA-256 hash and the selected winner.
 - **Contracts:** each contract stores the signature PNG, the SHA-256 of the exact contract text, the IP address, the user agent and a server timestamp.
-- **Security:** bcrypt cost 12, 5-attempt lockout for 15 minutes, a jti denylist on logout, 30-minute inactivity timeout, CSP `script-src 'self'`, rate-limited login, parameterized SQL only, and `textContent` only in the UI.
+- **Security:** bcrypt cost 12, 5-attempt lockout for 15 minutes, a jti denylist on logout, 30-minute inactivity timeout, CSP `script-src 'self'`, rate-limited login, parameterized SQL only, and no raw HTML in the UI (React escapes all rendered text; `dangerouslySetInnerHTML` is not used).
 
 ## Notes on environment-specific choices
 
@@ -139,3 +155,5 @@ Key design points from the documentation:
   is resumed by the Scheduler every 15 minutes, or by the Admin with **Resume Chapa transfer**. The original
   idempotency key is reused as the Chapa reference, so a transfer that did reach Chapa is never paid twice.
 - **Packaging:** never ship `.env`, `backups/` or `storage/` contents. They hold secrets, member data and signatures.
+#   W e b - B a s e d - E Q U B  
+ 
