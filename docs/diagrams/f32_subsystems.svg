@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="960" viewBox="0 0 1040 960"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker><marker id="open" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333333" stroke-width="1.4"/></marker><marker id="many" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M15,0 L1,8 L15,16 M1,8 L15,8 M3,0 L3,16" fill="none" stroke="#333333" stroke-width="1.3"/></marker><marker id="one" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M1,8 L15,8 M8,1 L8,15 M12,1 L12,15" fill="none" stroke="#333333" stroke-width="1.3"/></marker><marker id="zone" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M1,8 L15,8 M12,1 L12,15" fill="none" stroke="#333333" stroke-width="1.3"/><circle cx="5" cy="8" r="3.4" fill="white" stroke="#333333" stroke-width="1.2"/></marker></defs><rect width="1040" height="960" fill="white"/><path d="M15,41 L15,15 L467.8,15 L477.8,41 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="15" y="41" width="1010" height="99" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="25" y="34" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#111">Presentation Subsystem: React single-page application</text>
+<rect x="30" y="60" width="184" height="60" rx="6" fill="#EAF2FB" stroke="#333333" stroke-width="1.4"/>
+<text x="122.0" y="95.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Admin Portal</text>
+<rect x="229" y="60" width="184" height="60" rx="6" fill="#EAF2FB" stroke="#333333" stroke-width="1.4"/>
+<text x="321.0" y="86.10000000000001" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Record Officer</text>
+<text x="321.0" y="104.70000000000002" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Portal</text>
+<rect x="428" y="60" width="184" height="60" rx="6" fill="#EAF2FB" stroke="#333333" stroke-width="1.4"/>
+<text x="520.0" y="95.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Auditor Portal</text>
+<rect x="627" y="60" width="184" height="60" rx="6" fill="#EAF2FB" stroke="#333333" stroke-width="1.4"/>
+<text x="719.0" y="95.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Member Portal</text>
+<rect x="826" y="60" width="184" height="60" rx="6" fill="#EAF2FB" stroke="#333333" stroke-width="1.4"/>
+<text x="918.0" y="86.10000000000001" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Public Pages</text>
+<text x="918.0" y="104.70000000000002" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">(sign-in, join link)</text>
+<polyline points="520,140 520,185" fill="none" stroke="#333333" stroke-width="1.4" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="417.85" y="155" width="204.29999999999998" height="19" fill="white" opacity="0.92"/>
+<text x="520" y="168" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">REST over HTTPS (JSON, JWT)</text>
+<path d="M15,211 L15,185 L448.6,185 L458.6,211 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="15" y="211" width="1010" height="454" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="25" y="204" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#111">Application Subsystem: Node.js / Express REST API</text>
+<path d="M30,258 L30,232 L184.5,232 L194.5,258 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="30" y="258" width="200" height="99" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="40" y="251" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#111">Identity &amp; Access</text>
+<rect x="45" y="280" width="170" height="60" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="130.0" y="306.09999999999997" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Auth &amp; RBAC</text>
+<text x="130.0" y="324.7" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">(JWT, roles)</text>
+<path d="M245,258 L245,232 L437.0,232 L447.0,258 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="245" y="258" width="240" height="99" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="255" y="251" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#111">Reporting &amp; Visibility</text>
+<rect x="258" y="280" width="105" height="60" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="310.5" y="315.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Reports</text>
+<rect x="370" y="280" width="102" height="60" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="421.0" y="315.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Audit</text>
+<path d="M500,258 L500,232 L608.0,232 L618.0,258 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="500" y="258" width="225" height="99" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="510" y="251" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#111">Enforcement</text>
+<rect x="512" y="280" width="100" height="60" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="562.0" y="315.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Penalty</text>
+<rect x="618" y="280" width="100" height="60" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="668.0" y="315.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Blacklist</text>
+<path d="M755,258 L755,232 L878.0,232 L888.0,258 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="755" y="258" width="255" height="99" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="765" y="251" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#111">Orchestration</text>
+<rect x="768" y="280" width="120" height="60" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="828.0" y="306.09999999999997" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Scheduler</text>
+<text x="828.0" y="324.7" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">(node-cron)</text>
+<rect x="896" y="280" width="104" height="60" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="948.0" y="315.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Reminders</text>
+<polyline points="755,310 725,310" fill="none" stroke="#333333" stroke-width="1.4" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<path d="M30,421 L30,395 L139.5,395 L149.5,421 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="30" y="421" width="980" height="169" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="40" y="414" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#111">Core Domain</text>
+<rect x="45" y="440" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="134.0" y="474.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Members</text>
+<rect x="238" y="440" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="327.0" y="474.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Contracts</text>
+<rect x="431" y="440" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="520.0" y="474.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Groups &amp; Rules</text>
+<rect x="624" y="440" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="713.0" y="474.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Rounds</text>
+<rect x="817" y="440" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="906.0" y="474.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Contributions</text>
+<rect x="45" y="512" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="134.0" y="546.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Chapa Payments</text>
+<rect x="238" y="512" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="327.0" y="546.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Lottery</text>
+<rect x="431" y="512" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="520.0" y="546.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Payouts</text>
+<rect x="624" y="512" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="713.0" y="546.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Registration</text>
+<rect x="817" y="512" width="178" height="58" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="906.0" y="546.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Votes</text>
+<polyline points="882,357 882,395" fill="none" stroke="#333333" stroke-width="1.4" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<rect x="904.0" y="369" width="92.0" height="18" fill="white" opacity="0.92"/>
+<text x="950" y="381" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">scheduled jobs</text>
+<rect x="30" y="603" width="980" height="46" rx="4" fill="#FFFFFF" stroke="#333333" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="520" y="632" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" font-style="italic" fill="#333">Shared core: MySQL pool and transactions  ·  notifier and mailer  ·  request validation (zod)  ·  error handling  ·  logging</text>
+<path d="M15,726 L15,700 L154.2,700 L164.2,726 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="15" y="726" width="400" height="219" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="25" y="719" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#111">Data Subsystem</text>
+<path d="M40,764 L40,910 A85.0,12 0 0 0 210,910 L210,764" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<ellipse cx="125.0" cy="764" rx="85.0" ry="12" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="125.0" y="847.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">MySQL Database</text>
+<text x="125.0" y="865.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#111">(26 tables, InnoDB)</text>
+<rect x="230" y="770" width="168" height="90" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="314.0" y="801.8" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Protected</text>
+<text x="314.0" y="820.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">File Store</text>
+<text x="314.0" y="839.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">(photos, signatures)</text>
+<path d="M440,726 L440,700 L577.6,700 L587.6,726 Z" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<rect x="440" y="726" width="585" height="219" rx="0" fill="#FBFBFB" stroke="#333333" stroke-width="1.6"/>
+<text x="450" y="719" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#111">Infrastructure</text>
+<rect x="460" y="750" width="170" height="75" rx="6" fill="#FFF8E6" stroke="#333333" stroke-width="1.4"/>
+<text x="545.0" y="783.6" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Chapa Gateway</text>
+<text x="545.0" y="802.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">(external)</text>
+<rect x="650" y="750" width="170" height="75" rx="6" fill="#FFF8E6" stroke="#333333" stroke-width="1.4"/>
+<text x="735.0" y="783.6" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">SMTP Mail Server</text>
+<text x="735.0" y="802.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">(external, Gmail)</text>
+<rect x="460" y="852" width="170" height="72" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="545.0" y="884.1" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Backup Worker</text>
+<text x="545.0" y="902.7" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">(mysqldump + gpg)</text>
+<rect x="650" y="852" width="170" height="72" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="735.0" y="874.8" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Nginx Reverse</text>
+<text x="735.0" y="893.4" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Proxy</text>
+<text x="735.0" y="912.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">(TLS, static files)</text>
+<rect x="840" y="852" width="170" height="72" rx="6" fill="#F4F4F4" stroke="#333333" stroke-width="1.4"/>
+<text x="925.0" y="884.1" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">PM2 / systemd</text>
+<text x="925.0" y="902.7" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">(process manager)</text>
+<rect x="840" y="750" width="170" height="75" rx="6" fill="#FFF8E6" stroke="#333333" stroke-width="1.4"/>
+<text x="925.0" y="783.6" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#111">Offsite Backup</text>
+<text x="925.0" y="802.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" font-style="italic" fill="#444">Store (external)</text>
+<polyline points="125,665 125,752" fill="none" stroke="#333333" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="135" y="678" width="29.599999999999998" height="18" fill="white" opacity="0.92"/>
+<text x="135" y="690" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222">SQL</text>
+<polyline points="600,665 600,750" fill="none" stroke="#333333" stroke-width="1.4" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="608" y="678" width="125.60000000000001" height="18" fill="white" opacity="0.92"/>
+<text x="608" y="690" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222">API calls / webhook</text>
+<polyline points="735,665 735,750" fill="none" stroke="#333333" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="743" y="678" width="36.8" height="18" fill="white" opacity="0.92"/>
+<text x="743" y="690" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222">SMTP</text>
+<polyline points="460,888 210,888" fill="none" stroke="#333333" stroke-width="1.4" marker-end="url(#arrow)"/>
+<rect x="295.0" y="870" width="80.0" height="18" fill="white" opacity="0.92"/>
+<text x="335" y="882" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#222">nightly dump</text>
+<polyline points="600,852 600,838 925,838 925,825" fill="none" stroke="#333333" stroke-width="1.4" marker-end="url(#arrow)"/></svg>

@@ -100,7 +100,7 @@ async function forgotPassword(email, actor) {
     const raw = crypto.randomBytes(32).toString('hex');
     const hash = crypto.createHash('sha256').update(raw).digest('hex');
     await repo.createReset(user.user_id, hash);
-    const link = `${config().publicBaseUrl}/reset-password.html?token=${raw}`;
+    const link = `${config().publicBaseUrl}/reset-password?token=${raw}`;
     await notifier.email(user.email, 'Password reset - Addis Digital Ekub',
       `A password reset was requested for your account.\nOpen this link within 30 minutes to set a new password:\n${link}\nIf you did not request this, ignore this message.`);
     await audit.record({ ...actor, actorUserId: user.user_id }, 'AUTH_PASSWORD_RESET_REQUESTED', 'users', user.user_id, null, 'INFO');
@@ -152,7 +152,7 @@ const ROLE_NAME = { ADMIN: 'Admin (Equb Manager)', RECORD_OFFICER: 'Record Offic
 async function sendPasswordSetupLink(user, conn) {
   const raw = crypto.randomBytes(32).toString('hex');
   await repo.createReset(user.user_id, crypto.createHash('sha256').update(raw).digest('hex'), INVITE_MINUTES, conn);
-  const link = `${config().publicBaseUrl}/reset-password.html?token=${raw}&setup=1`;
+  const link = `${config().publicBaseUrl}/reset-password?token=${raw}&setup=1`;
   await notifier.email(user.email, 'Your Addis Digital Ekub staff account',
     `An account was created for you on the Addis Digital Ekub system.
 Role: ${ROLE_NAME[user.role] || user.role}
@@ -162,7 +162,7 @@ Username: ${user.username}
     + `Open this link within 72 hours to choose your password:
 ${link}
 
-After that, sign in at ${config().publicBaseUrl}/login.html.`, conn);
+After that, sign in at ${config().publicBaseUrl}/login.`, conn);
   return link;
 }
 

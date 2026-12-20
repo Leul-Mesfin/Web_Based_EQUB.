@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Equb API Tester</title>
+  <link rel="stylesheet" href="/tester.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <strong>Equb API Tester</strong>
+      <span class="muted" id="server-status">checking server…</span>
+    </div>
+    <label class="pw">Admin password
+      <input type="password" id="admin-password" autocomplete="off" placeholder="required for login">
+    </label>
+    <div class="actions">
+      <button id="run-all" class="primary">Run all</button>
+      <button id="stop-run" hidden>Stop</button>
+      <button id="reset">Reset variables</button>
+    </div>
+  </header>
+
+  <div id="summary" class="summary" hidden></div>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Requests"></nav>
+
+    <main class="main">
+      <section id="empty" class="empty">
+        <h1>Test each API by hand</h1>
+        <ol>
+          <li>Enter the admin password at the top.</li>
+          <li>Start with <b>01 Health &amp; Authentication → Health check</b>, then go down the list in order.
+            Each request saves IDs (tokens, group, member, round…) that later requests use.</li>
+          <li>Click <b>Send</b>. You see the response and the checks that passed or failed.</li>
+          <li>You can edit the URL or body before sending to try your own input.</li>
+        </ol>
+        <p class="muted">Or press <b>Run all</b> to send every request in order.</p>
+      </section>
+
+      <section id="request" hidden>
+        <p class="crumb" id="req-folder"></p>
+        <h1 id="req-name"></h1>
+        <p class="muted" id="req-desc"></p>
+
+        <div class="urlbar">
+          <span class="method" id="req-method"></span>
+          <input id="req-url" spellcheck="false" aria-label="URL">
+          <button id="send" class="primary">Send</button>
+        </div>
+        <p class="resolved"><span class="muted">Sends to:</span> <code id="req-resolved"></code></p>
+
+        <div class="row">
+          <label>Signed in as
+            <select id="req-auth">
+              <option value="">No token (public)</option>
+              <option value="admin">Admin</option>
+              <option value="officer">Record Officer</option>
+              <option value="auditor">Auditor</option>
+              <option value="member">Member</option>
+            </select>
+          </label>
+          <button id="reset-req" class="link">Undo my edits</button>
+        </div>
+
+        <div id="body-wrap">
+          <label for="req-body" class="lbl">Request body (JSON) — <span class="muted">{{name}} values are filled in from saved variables</span></label>
+          <textarea id="req-body" spellcheck="false" rows="10"></textarea>
+        </div>
+
+        <div id="response" hidden>
+          <h2>Response</h2>
+          <div class="resmeta">
+            <span id="res-status" class="status"></span>
+            <span id="res-time" class="muted"></span>
+            <span id="res-type" class="muted"></span>
+          </div>
+          <h3>Checks</h3>
+          <ul id="res-tests" class="tests"></ul>
+          <h3>Body</h3>
+          <div id="res-body"></div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="vars">
+      <h2>Saved variables</h2>
+      <p class="muted small">Filled in automatically as you send requests.</p>
+      <table><tbody id="vars"></tbody></table>
+    </aside>
+  </div>
+
+  <script src="/vendor/chai.js"></script>
+  <script src="/tester.js"></script>
+</body>
+</html>

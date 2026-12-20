@@ -29,7 +29,7 @@ const { eatDate, toSqlDateTime } = require('../../core/time');
 const { ValidationError, ConflictError, NotFoundError } = require('../../core/errors');
 
 const sha256 = (s) => crypto.createHash('sha256').update(String(s)).digest('hex');
-const joinUrl = (raw) => `${config().publicBaseUrl}/join.html?token=${raw}`;
+const joinUrl = (raw) => `${config().publicBaseUrl}/join?token=${raw}`;
 
 // ---------- Invites ----------
 async function createInvite({ groupId, note, days }, actor) {
@@ -151,7 +151,7 @@ async function submit(raw, input, ctx) {
       }
       await notifier.email(email, 'Registration received - Addis Digital Ekub',
         `Dear ${input.fullName.trim()},\n\nWe received your Ekub registration. A Record Officer will check your details and ID photo.\n`
-        + `You will get another email when your registration is approved. After that you can sign in at ${config().publicBaseUrl}/login.html with this email address (${email}) and the password you chose.`, conn);
+        + `You will get another email when your registration is approved. After that you can sign in at ${config().publicBaseUrl}/login with this email address (${email}) and the password you chose.`, conn);
       return { applicationId: r.insertId };
     });
   } catch (e) {
@@ -210,7 +210,7 @@ async function approve(id, actor) {
     await notifier.email(app.email, 'Your Ekub registration is approved',
       `Dear ${app.full_name},\n\nYour registration has been approved. Your member number is ${created.memberCode}.\n`
       + `${groupName ? `You have joined the group "${groupName}".\n` : 'The office will add you to an Equb group.\n'}`
-      + `Sign in at ${config().publicBaseUrl}/login.html\nUsername: ${app.email}\nPassword: the password you chose when you registered.\n\n`
+      + `Sign in at ${config().publicBaseUrl}/login\nUsername: ${app.email}\nPassword: the password you chose when you registered.\n\n`
       + 'You will receive emails about your due payments, penalties, lottery results and payouts.', conn);
     return { memberId: created.memberId, memberCode: created.memberCode, username: app.email, groupJoined: groupName };
   });

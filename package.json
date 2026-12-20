@@ -9,11 +9,14 @@
   },
   "scripts": {
     "setup": "node server/src/db/setup.js",
+    "build": "vite build",
     "start": "node server/src/server.js",
     "dev": "node --watch server/src/server.js",
+    "dev:client": "vite",
     "migrate": "node server/src/db/migrate.js",
     "test": "node --test \"server/tests/**/*.test.js\"",
     "test:e2e": "node server/tests/e2e/run.js",
+    "api-tester": "node tools/api-tester/server.js",
     "backup": "node -e \"require('./server/src/modules/scheduler/backup').runBackup().then(r=>console.log(r))\""
   },
   "dependencies": {
@@ -28,6 +31,13 @@
     "nodemailer": "^7.0.13",
     "pdfkit": "^0.20.2",
     "qrcode": "^1.5.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.1",
     "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "vite": "6.4.1"
   }
 }

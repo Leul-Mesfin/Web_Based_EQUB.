@@ -1,0 +1,329 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1012" height="1215" viewBox="0 0 1012 1215"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker><marker id="open" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333333" stroke-width="1.4"/></marker><marker id="many" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M15,0 L1,8 L15,16 M1,8 L15,8 M3,0 L3,16" fill="none" stroke="#333333" stroke-width="1.3"/></marker><marker id="one" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M1,8 L15,8 M8,1 L8,15 M12,1 L12,15" fill="none" stroke="#333333" stroke-width="1.3"/></marker><marker id="zone" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M1,8 L15,8 M12,1 L12,15" fill="none" stroke="#333333" stroke-width="1.3"/><circle cx="5" cy="8" r="3.4" fill="white" stroke="#333333" stroke-width="1.2"/></marker></defs><rect width="1012" height="1215" fill="white"/><polyline points="100,196 100,166" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="330,824 330,860" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="400,824 400,860" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<text x="340" y="852" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">member</text>
+<text x="410" y="852" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#555">guarantor</text>
+<polyline points="360,362 360,326" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="612,166 612,202" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="612,380 612,344" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="612,558 612,522" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="612,754 612,718" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="864,256 864,220" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="864,558 864,522" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="208,389.0 216,389.0 216,117 208,117" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="260,989.0 223,989.0 223,99 208,99" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="260,597.0 251,597.0 251,884 260,884" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="260,455.0 244,455.0 244,904 260,904" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="260,135.0 237,135.0 237,924 260,924" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="512,473.0 467,473.0 467,900 460,900" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="512,651.0 474,651.0 474,925 460,925" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="512,811.0 481,811.0 481,950 460,950" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="460,117.0 488,117.0 488,215 512,215" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="460,259.0 512,259.0" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="460,437.0 495,437.0 495,318 512,318" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="512,615.0 504,615.0 504,336 512,336" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="764,117.0 754,117.0 754,400 712,400" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="764,615.0 742,615.0 742,425 712,425" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="764,829.0 730,829.0 730,450 712,450" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="964,455.0 976,455.0 976,207 964,207" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="964,509.0 982,509.0 982,483.0 964,483.0" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="964,135.0 1004,135.0 1004,1040 290,1040 290,1002" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="964,633.0 996,633.0 996,1031 320,1031 320,1002" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<polyline points="964,847.0 988,847.0 988,1022 350,1022 350,1002" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<rect x="8" y="60" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="8" y="60" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="108.0" y="77" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">users</text>
+<text x="13" y="103" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="54" y="103" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">user_id</text>
+<text x="54" y="121" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">username (email)</text>
+<text x="54" y="139" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">role</text>
+<text x="54" y="157" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<rect x="8" y="196" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="8" y="196" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="108.0" y="213" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">password_resets</text>
+<text x="13" y="239" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="54" y="239" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">reset_id</text>
+<text x="13" y="257" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="54" y="257" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">user_id</text>
+<text x="54" y="275" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">token_hash</text>
+<text x="54" y="293" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">expires_at</text>
+<rect x="8" y="332" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="8" y="332" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="108.0" y="349" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">portal_notifications</text>
+<text x="13" y="375" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="54" y="375" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">notification_id</text>
+<text x="13" y="393" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="54" y="393" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">user_id</text>
+<text x="54" y="411" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">title</text>
+<text x="54" y="429" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">read_at</text>
+<rect x="8" y="468" width="200" height="70" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="8" y="468" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="108.0" y="485" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">token_denylist</text>
+<text x="13" y="511" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="54" y="511" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">jti</text>
+<text x="54" y="529" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">expires_at</text>
+<rect x="8" y="568" width="200" height="88" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="8" y="568" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="108.0" y="585" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">system_config</text>
+<text x="13" y="611" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="54" y="611" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">config_key</text>
+<text x="54" y="629" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">config_value</text>
+<text x="13" y="647" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="54" y="647" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">updated_by</text>
+<text x="203" y="647" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="8" y="686" width="200" height="124" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="8" y="686" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="108.0" y="703" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">audit_log</text>
+<text x="13" y="729" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="54" y="729" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">log_id</text>
+<text x="13" y="747" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="54" y="747" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">actor_user_id</text>
+<text x="203" y="747" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<text x="54" y="765" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">action</text>
+<text x="54" y="783" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">target_entity</text>
+<text x="54" y="801" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">occurred_at</text>
+<rect x="8" y="840" width="200" height="88" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="8" y="840" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="108.0" y="857" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">scheduler_runs</text>
+<text x="13" y="883" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="54" y="883" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">run_id</text>
+<text x="54" y="901" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">job_name</text>
+<text x="54" y="919" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<rect x="260" y="60" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="260" y="60" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="360.0" y="77" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">group_members</text>
+<text x="265" y="103" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="306" y="103" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">gm_id</text>
+<text x="265" y="121" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="121" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">group_id</text>
+<text x="265" y="139" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="139" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">member_id</text>
+<text x="306" y="157" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">has_won</text>
+<rect x="260" y="202" width="200" height="124" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="260" y="202" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="360.0" y="219" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">registration_invites</text>
+<text x="265" y="245" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="306" y="245" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">invite_id</text>
+<text x="265" y="263" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="263" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">group_id</text>
+<text x="306" y="281" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">token_hash</text>
+<text x="306" y="299" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">expires_at</text>
+<text x="265" y="317" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="317" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">created_by</text>
+<text x="455" y="317" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="260" y="362" width="200" height="142" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="260" y="362" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="360.0" y="379" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">member_applications</text>
+<text x="265" y="405" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="306" y="405" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">application_id</text>
+<text x="265" y="423" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="423" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">invite_id</text>
+<text x="265" y="441" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="441" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">group_id</text>
+<text x="265" y="459" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="459" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">member_id</text>
+<text x="306" y="477" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<text x="265" y="495" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">reviewed_by</text>
+<text x="455" y="495" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="260" y="540" width="200" height="124" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="260" y="540" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="360.0" y="557" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">blacklist</text>
+<text x="265" y="583" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="306" y="583" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">blacklist_id</text>
+<text x="265" y="601" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="601" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">member_id</text>
+<text x="306" y="619" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">reason</text>
+<text x="265" y="637" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="637" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">listed_by</text>
+<text x="455" y="637" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<text x="265" y="655" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="655" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">cleared_by</text>
+<text x="455" y="655" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="260" y="700" width="200" height="124" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="260" y="700" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="360.0" y="717" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">contracts</text>
+<text x="265" y="743" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="306" y="743" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">contract_id</text>
+<text x="265" y="761" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="761" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">member_id</text>
+<text x="265" y="779" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="779" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">guarantor_member_id</text>
+<text x="306" y="797" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">contract_text_hash</text>
+<text x="306" y="815" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<rect x="260" y="860" width="200" height="142" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="260" y="860" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="360.0" y="877" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">members</text>
+<text x="265" y="903" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="306" y="903" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">member_id</text>
+<text x="306" y="921" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">full_name</text>
+<text x="306" y="939" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">national_id</text>
+<text x="306" y="957" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">phone</text>
+<text x="306" y="975" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">state</text>
+<text x="265" y="993" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="306" y="993" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">user_id</text>
+<rect x="512" y="60" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="512" y="60" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="612.0" y="77" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">group_rules</text>
+<text x="517" y="103" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK,FK</text>
+<text x="558" y="103" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">group_id</text>
+<text x="517" y="121" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="558" y="121" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">config_key</text>
+<text x="558" y="139" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">config_value</text>
+<text x="517" y="157" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="558" y="157" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">updated_by</text>
+<text x="707" y="157" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="512" y="202" width="200" height="142" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="512" y="202" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="612.0" y="219" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">equb_groups</text>
+<text x="517" y="245" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="558" y="245" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">group_id</text>
+<text x="558" y="263" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">name</text>
+<text x="558" y="281" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">contribution_amount</text>
+<text x="558" y="299" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">cycle_interval</text>
+<text x="558" y="317" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<text x="517" y="335" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="558" y="335" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">created_by</text>
+<text x="707" y="335" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="512" y="380" width="200" height="142" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="512" y="380" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="612.0" y="397" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">rounds</text>
+<text x="517" y="423" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="558" y="423" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">round_id</text>
+<text x="517" y="441" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="558" y="441" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">group_id</text>
+<text x="558" y="459" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">round_number</text>
+<text x="517" y="477" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="558" y="477" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">winner_member_id</text>
+<text x="558" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">pool_total</text>
+<text x="558" y="513" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<rect x="512" y="558" width="200" height="160" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="512" y="558" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="612.0" y="575" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">winner_votes</text>
+<text x="517" y="601" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="558" y="601" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">vote_id</text>
+<text x="517" y="619" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="558" y="619" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">group_id</text>
+<text x="517" y="637" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="558" y="637" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">round_id</text>
+<text x="517" y="655" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="558" y="655" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">nominee_member_id</text>
+<text x="558" y="673" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">threshold_percent</text>
+<text x="558" y="691" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<text x="517" y="709" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="558" y="709" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">created_by</text>
+<text x="707" y="709" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="512" y="754" width="200" height="88" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="512" y="754" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="612.0" y="771" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">winner_vote_ballots</text>
+<text x="517" y="797" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK,FK</text>
+<text x="558" y="797" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">vote_id</text>
+<text x="517" y="815" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK,FK</text>
+<text x="558" y="815" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">member_id</text>
+<text x="558" y="833" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">choice</text>
+<rect x="764" y="60" width="200" height="160" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="764" y="60" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="864.0" y="77" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">contributions</text>
+<text x="769" y="103" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="810" y="103" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">contribution_id</text>
+<text x="769" y="121" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="121" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">round_id</text>
+<text x="769" y="139" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="139" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">member_id</text>
+<text x="810" y="157" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">amount</text>
+<text x="810" y="175" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">chapa_tx_ref</text>
+<text x="810" y="193" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<text x="769" y="211" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="211" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">recorded_by</text>
+<text x="959" y="211" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="764" y="256" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="764" y="256" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="864.0" y="273" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">pending_payments</text>
+<text x="769" y="299" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="810" y="299" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">pp_id</text>
+<text x="769" y="317" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="317" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">contribution_id</text>
+<text x="810" y="335" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">idempotency_key</text>
+<text x="810" y="353" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<rect x="764" y="398" width="200" height="124" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="764" y="398" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="864.0" y="415" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">receipts</text>
+<text x="769" y="441" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="810" y="441" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">receipt_id</text>
+<text x="769" y="459" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="459" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">contribution_id</text>
+<text x="769" y="477" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="477" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">payout_id</text>
+<text x="810" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">receipt_number</text>
+<text x="769" y="513" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="513" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">replaced_by_receipt_id</text>
+<rect x="764" y="558" width="200" height="178" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="764" y="558" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="864.0" y="575" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">payouts</text>
+<text x="769" y="601" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="810" y="601" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">payout_id</text>
+<text x="769" y="619" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="619" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">round_id</text>
+<text x="769" y="637" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="637" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">member_id</text>
+<text x="810" y="655" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">amount</text>
+<text x="810" y="673" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">disbursement_method</text>
+<text x="810" y="691" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<text x="769" y="709" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="709" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">approved_by</text>
+<text x="959" y="709" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<text x="769" y="727" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="727" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">disbursed_by</text>
+<text x="959" y="727" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="764" y="772" width="200" height="142" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="764" y="772" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="864.0" y="789" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">lottery_results</text>
+<text x="769" y="815" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="810" y="815" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">lottery_id</text>
+<text x="769" y="833" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="833" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">round_id</text>
+<text x="769" y="851" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="851" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">winner_member_id</text>
+<text x="810" y="869" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">result_hash</text>
+<text x="769" y="887" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#444">ref</text>
+<text x="810" y="887" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">vote_id</text>
+<text x="959" y="887" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ winner_votes</text>
+<text x="769" y="905" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" font-style="italic" fill="#444">FK</text>
+<text x="810" y="905" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">witness_user_id</text>
+<text x="959" y="905" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ users</text>
+<rect x="8" y="1075" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="8" y="1075" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="108.0" y="1092" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">chapa_log</text>
+<text x="13" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="54" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">log_id</text>
+<text x="54" y="1136" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">operation</text>
+<text x="54" y="1154" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">reference</text>
+<text x="54" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">outcome</text>
+<rect x="260" y="1075" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="260" y="1075" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="360.0" y="1092" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">notifications_outbox</text>
+<text x="265" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="306" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">outbox_id</text>
+<text x="306" y="1136" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">channel</text>
+<text x="306" y="1154" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">recipient</text>
+<text x="306" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">status</text>
+<rect x="512" y="1075" width="200" height="106" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.3"/>
+<rect x="512" y="1075" width="200" height="24" rx="3" fill="#E3EAF3" stroke="#333" stroke-width="1.3"/>
+<text x="612.0" y="1092" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111">email_reminders</text>
+<text x="517" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK,ref</text>
+<text x="558" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">member_id</text>
+<text x="707" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ members</text>
+<text x="517" y="1136" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK,ref</text>
+<text x="558" y="1136" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">round_id</text>
+<text x="707" y="1136" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" font-style="italic" fill="#666">→ rounds</text>
+<text x="517" y="1154" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#1F3F6E">PK</text>
+<text x="558" y="1154" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">kind</text>
+<text x="558" y="1172" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="normal" fill="#111">sent_at</text>
+<text x="8" y="30" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" font-style="italic" fill="#333">Crow's-foot notation. Every table is shown with its primary key, all foreign keys and its principal columns.</text>
+<rect x="764" y="1075" width="240" height="118" rx="3" fill="#FFFFFF" stroke="#333333" stroke-width="1.1" stroke-dasharray="4,3"/>
+<text x="774" y="1095" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#111">Legend</text>
+<polyline points="834,1115 776,1115" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#one)" marker-start="url(#many)"/>
+<text x="844" y="1119" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111">one (left) to many (right)</text>
+<text x="774" y="1141" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111">PK primary key, FK foreign key</text>
+<text x="774" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111">→ users: FK to users (no line drawn)</text>
+<text x="774" y="1181" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111">ref: logical reference, no FK constraint</text></svg>

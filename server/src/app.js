@@ -1,7 +1,8 @@
 'use strict';
 /**
  * API Server (Table 3.6): Express application exposing the versioned REST API
- * under /api/v1 (Section 2.7.5) and serving the four browser portals.
+ * under /api/v1 (Section 2.7.5) and serving the React single-page application that holds
+ * the four browser portals (client/, built to client/dist).
  */
 const path = require('path');
 const express = require('express');
@@ -81,10 +82,35 @@ function createApp() {
   api.use('/votes', votesRouter);
   app.use('/api/v1', api);
 
-  app.get('/', (_req, res) => res.redirect('/login.html'));
+  // ---------- React front end (client/, built to client/dist with `npm run build`) ----------
   if (!chapaService.isSim()) app.use('/chapa-sandbox', (_req, res) => res.status(404).send('Not found'));
-  app.use(express.static(path.join(cfg.paths.root, 'public'), { extensions: ['html'], index: false, maxAge: cfg.env === 'production' ? '1h' : 0 }));
   app.use('/locales', express.static(cfg.paths.locales, { maxAge: 0 }));
+
+  // Links sent before the move to React (emails, printed QR codes, Chapa return URLs) used
+  // *.html pages: /member/payment-status.html?tx_ref=.. -> /member/payment-status?tx_ref=..
+  app.get(/^\/(.+)\.html$/, (req, res, next) => {
+    if (req.path === '/index.html') return next();
+    const page = req.params[0];
+    const query = req.originalUrl.slice(req.path.length);
+    const detail = /^(admin|officer|auditor)\/(group|member)$/.exec(page);
+    if (detail && req.query.id) return res.redirect(301, `/${detail[1]}/${detail[2]}s/${encodeURIComponent(req.query.id)}`);
+    return res.redirect(301, `/${page}${query}`);
+  });
+
+  // Hashed bundles (assets/) never change, so browsers may keep them; index.html is always revalidated.
+  app.use('/assets', express.static(path.join(cfg.paths.public, 'assets'), { immutable: true, maxAge: cfg.env === 'production' ? '1y' : 0 }));
+  app.use('/assets', (_req, res) => res.status(404).type('text').send('Not found'));
+  app.use(express.static(cfg.paths.public, { index: false, maxAge: 0 }));
+
+  // Single-page application: every other browser route is rendered by React Router.
+  const indexHtml = path.join(cfg.paths.public, 'index.html');
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api/')) return next();
+    res.set('Cache-Control', 'no-cache');
+    return res.sendFile(indexHtml, (err) => {
+      if (err) res.status(503).type('text').send('The web front end has not been built yet. Run "npm run build" and restart the server.');
+    });
+  });
 
   app.use(notFound);
   app.use(errorHandler);

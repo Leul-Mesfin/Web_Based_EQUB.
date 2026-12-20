@@ -13,3 +13,5 @@ backups/*
 postman/*.html
 # Editor settings
 .vscode/
+# React production build (npm run build)
+client/dist/

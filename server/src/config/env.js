@@ -90,7 +90,7 @@ function load() {
     },
     paths: {
       root,
-      public: path.join(root, 'public'),
+      public: path.join(root, 'client', 'dist'), // React build output (npm run build)
       signatures: path.join(root, 'storage', 'signatures'),
       photos: path.join(root, 'storage', 'photos'),
       receipts: path.join(root, 'storage', 'receipts'),

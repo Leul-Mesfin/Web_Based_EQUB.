@@ -225,12 +225,12 @@
     },
     {
       "key": "sigPng",
-      "value": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHgAAAAoCAYAAAA16j4lAAABDklEQVR4nO2XwQ3DMAwDvf/S7gJJkcSSSVn3uF8bkTwUSMecc8C5yAMAggHBgOCmyAMAggHBgOCmyAMAguEUwWOMeYU6V1SXtoLvxDoMVL1HmVHcRbv2sBok4rPOXRQ9LAbJ/t6uLo49yshdHbVrD9koTs9SyM14llRwRgmF5AwhmZLLylVI3tUj9EdQeZTTbmTcKS93x63t/10j31UqhFTeVL3Mhb3EOYdbvR35hru7R9R9y1AOkh16ROSwGtVBsluP1UyPDzw97jLK23Gq9Xia7/PD71APsZq/Wo9tgtXloySrc77tEiL430DqslGi1bm+dgkTDDWRBwAEA4IBwU2RBwAEA4IBwU2RB4BcfnF2o0aEUWfuAAAAAElFTkSuQmCC",
+      "value": "",
       "type": "string"
     },
     {
       "key": "photoPng",
-      "value": "data:image/png;base64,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",
+      "value": "",
       "type": "string"
     }
   ],
@@ -255,7 +255,18 @@
                   "pm.collectionVariables.set('today', d(0));",
                   "pm.collectionVariables.set('startDate', d(7));",
                   "const p = () => '09' + String(Math.floor(Math.random() * 1e8)).padStart(8, '0');",
-                  "pm.collectionVariables.set('phoneA', p()); pm.collectionVariables.set('phoneB', p()); pm.collectionVariables.set('phoneC', p());"
+                  "pm.collectionVariables.set('phoneA', p()); pm.collectionVariables.set('phoneB', p()); pm.collectionVariables.set('phoneC', p());",
+                  "",
+                  "// ---- Build test PNG images (signature with ink, and a >1 KB photo) ----",
+                  "function crc32(b) { let c, crc = 0xffffffff; for (let n = 0; n < b.length; n++) { c = (crc ^ b[n]) & 0xff; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; crc = (crc >>> 8) ^ c; } return (crc ^ 0xffffffff) >>> 0; }",
+                  "function adler32(b) { let a = 1, s = 0; for (let i = 0; i < b.length; i++) { a = (a + b[i]) % 65521; s = (s + a) % 65521; } return ((s << 16) | a) >>> 0; }",
+                  "const u32 = (n) => [(n >>> 24) & 255, (n >>> 16) & 255, (n >>> 8) & 255, n & 255];",
+                  "function zlibStored(d) { const o = [0x78, 0x01]; for (let i = 0; i < d.length; i += 65535) { const len = Math.min(65535, d.length - i); o.push(i + len >= d.length ? 1 : 0, len & 255, len >> 8, ~len & 255, (~len >> 8) & 255); for (let j = 0; j < len; j++) o.push(d[i + j]); } return o.concat(u32(adler32(d))); }",
+                  "function chunk(type, data) { const t = type.split('').map((ch) => ch.charCodeAt(0)); const td = t.concat(data); return u32(data.length).concat(td, u32(crc32(td))); }",
+                  "function b64(bytes) { const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'; let s = ''; for (let i = 0; i < bytes.length; i += 3) { const n = (bytes[i] << 16) | ((bytes[i + 1] || 0) << 8) | (bytes[i + 2] || 0); s += A[(n >> 18) & 63] + A[(n >> 12) & 63] + (i + 1 < bytes.length ? A[(n >> 6) & 63] : '=') + (i + 2 < bytes.length ? A[n & 63] : '='); } return s; }",
+                  "function png(w, h, pixel) { const raw = []; for (let y = 0; y < h; y++) { raw.push(0); for (let x = 0; x < w; x++) raw.push(...pixel(x, y)); } const ihdr = u32(w).concat(u32(h), [8, 6, 0, 0, 0]); const bytes = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a].concat(chunk('IHDR', ihdr), chunk('IDAT', zlibStored(raw)), chunk('IEND', [])); return 'data:image/png;base64,' + b64(bytes); }",
+                  "pm.collectionVariables.set('sigPng', png(120, 40, (x, y) => (Math.abs(y - 20 - Math.round(8 * Math.sin(x / 8))) < 2 && x > 8 && x < 112 ? [0, 0, 0, 255] : [255, 255, 255, 0])));",
+                  "pm.collectionVariables.set('photoPng', png(48, 48, (x, y) => [(x * 37 + y * 11) & 255, (x * 5) & 255, (y * 5) & 255, 255]));"
                 ]
               }
             },
@@ -275,11 +286,18 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/health",
+            "url": {
+              "raw": "{{baseUrl}}/health",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "health"
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -306,11 +324,19 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/login",
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"no_such_user_{{runId}}\",\n  \"password\": \"WrongPass123\"\n}",
@@ -348,11 +374,19 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/login",
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"{{adminUsername}}\",\n  \"password\": \"{{adminPassword}}\"\n}",
@@ -382,11 +416,19 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/auth/me",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -407,7 +449,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/auth/me",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -417,8 +468,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -440,7 +490,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/auth/me",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -450,8 +509,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -474,7 +532,16 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/auth/refresh",
+            "url": {
+              "raw": "{{baseUrl}}/auth/refresh",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "refresh"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -484,8 +551,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -507,7 +573,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/auth/notifications",
+            "url": {
+              "raw": "{{baseUrl}}/auth/notifications",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "notifications"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -517,8 +592,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -540,7 +614,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/auth/notifications/read",
+            "url": {
+              "raw": "{{baseUrl}}/auth/notifications/read",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "notifications",
+                "read"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -550,8 +634,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -577,11 +660,20 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/password/forgot",
+            "url": {
+              "raw": "{{baseUrl}}/auth/password/forgot",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "password",
+                "forgot"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"email\": \"nobody.{{runId}}@mailinator.com\"\n}",
@@ -616,11 +708,20 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/password/reset",
+            "url": {
+              "raw": "{{baseUrl}}/auth/password/reset",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "password",
+                "reset"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"token\": \"0000000000000000000000000000000000000000000000000000000000000000\",\n  \"password\": \"NewPass1234\"\n}",
@@ -663,7 +764,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/users",
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -674,7 +783,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"pm_officer_{{runId}}\",\n  \"email\": \"pm.officer.{{runId}}@mailinator.com\",\n  \"password\": \"{{staffPassword}}\",\n  \"role\": \"RECORD_OFFICER\"\n}",
@@ -713,7 +821,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/users",
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -724,7 +840,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"pm_auditor_{{runId}}\",\n  \"email\": \"pm.auditor.{{runId}}@mailinator.com\",\n  \"password\": \"{{staffPassword}}\",\n  \"role\": \"AUDITOR\"\n}",
@@ -759,7 +874,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/users",
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -770,7 +893,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"pm_officer_{{runId}}\",\n  \"email\": \"pm.other.{{runId}}@mailinator.com\",\n  \"password\": \"{{staffPassword}}\",\n  \"role\": \"RECORD_OFFICER\"\n}",
@@ -806,7 +928,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/users",
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -817,7 +947,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"pm_bad_{{runId}}\",\n  \"email\": \"pm.bad.{{runId}}@mailinator.com\",\n  \"password\": \"{{staffPassword}}\",\n  \"role\": \"MEMBER\"\n}",
@@ -852,7 +981,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/users/{{officerUserId}}/password",
+            "url": {
+              "raw": "{{baseUrl}}/users/{{officerUserId}}/password",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "{{officerUserId}}",
+                "password"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -863,7 +1002,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"password\": \"{{staffPassword}}\"\n}",
@@ -913,11 +1051,20 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/password/reset",
+            "url": {
+              "raw": "{{baseUrl}}/auth/password/reset",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "password",
+                "reset"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"token\": \"{{auditorSetupToken}}\",\n  \"password\": \"{{staffPassword}}\"\n}",
@@ -954,11 +1101,19 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/login",
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"pm_officer_{{runId}}\",\n  \"password\": \"{{staffPassword}}\"\n}",
@@ -995,11 +1150,19 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/login",
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"pm_auditor_{{runId}}\",\n  \"password\": \"{{staffPassword}}\"\n}",
@@ -1030,7 +1193,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/users",
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1040,8 +1211,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -1067,7 +1237,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/users",
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1078,7 +1256,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"pm_x_{{runId}}\",\n  \"email\": \"pm.x.{{runId}}@mailinator.com\",\n  \"password\": \"{{staffPassword}}\",\n  \"role\": \"AUDITOR\"\n}",
@@ -1113,7 +1290,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/users/{{auditorUserId}}/status",
+            "url": {
+              "raw": "{{baseUrl}}/users/{{auditorUserId}}/status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "{{auditorUserId}}",
+                "status"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1124,7 +1311,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"status\": \"SUSPENDED\"\n}",
@@ -1154,7 +1340,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/auth/me",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1164,8 +1359,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -1191,7 +1385,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/users/{{auditorUserId}}/status",
+            "url": {
+              "raw": "{{baseUrl}}/users/{{auditorUserId}}/status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "{{auditorUserId}}",
+                "status"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1202,7 +1406,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"status\": \"ACTIVE\"\n}",
@@ -1233,7 +1436,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/auth/me",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1243,8 +1455,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -1272,7 +1483,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/chapa/mode",
+            "url": {
+              "raw": "{{baseUrl}}/chapa/mode",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "chapa",
+                "mode"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1282,8 +1502,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -1312,7 +1531,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/chapa/banks",
+            "url": {
+              "raw": "{{baseUrl}}/chapa/banks",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "chapa",
+                "banks"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1322,8 +1550,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -1350,7 +1577,16 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/chapa/verify-account",
+            "url": {
+              "raw": "{{baseUrl}}/chapa/verify-account",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "chapa",
+                "verify-account"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1361,7 +1597,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"bankCode\": \"{{bankCode}}\",\n  \"accountNumber\": \"{{accountA}}\",\n  \"accountName\": \"PM Member A\"\n}",
@@ -1396,7 +1631,16 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/chapa/verify-account",
+            "url": {
+              "raw": "{{baseUrl}}/chapa/verify-account",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "chapa",
+                "verify-account"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1407,7 +1651,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"bankCode\": \"{{bankCode}}\",\n  \"accountNumber\": \"{{accountA}}\",\n  \"accountName\": \"PM Member A\"\n}",
@@ -1439,7 +1682,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contracts/templates/member",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/templates/member",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "templates",
+                "member"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1449,8 +1702,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -1473,7 +1725,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contracts/templates/guarantor",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/templates/guarantor",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "templates",
+                "guarantor"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1483,8 +1745,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -1505,7 +1766,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contracts/templates/unknown",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/templates/unknown",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "templates",
+                "unknown"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1515,8 +1786,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -1550,7 +1820,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/groups",
+            "url": {
+              "raw": "{{baseUrl}}/groups",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1561,7 +1839,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"PM Group {{runId}}\",\n  \"maxMembers\": 2,\n  \"cycleInterval\": \"MONTHLY\",\n  \"contributionAmount\": \"500\",\n  \"startDate\": \"{{startDate}}\"\n}",
@@ -1597,7 +1874,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/groups",
+            "url": {
+              "raw": "{{baseUrl}}/groups",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1608,7 +1893,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"PM Group2 {{runId}}\",\n  \"maxMembers\": 5,\n  \"cycleInterval\": \"MONTHLY\",\n  \"contributionAmount\": \"500\",\n  \"startDate\": \"{{startDate}}\"\n}",
@@ -1643,7 +1927,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/groups",
+            "url": {
+              "raw": "{{baseUrl}}/groups",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1654,7 +1946,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"PM Past {{runId}}\",\n  \"maxMembers\": 5,\n  \"cycleInterval\": \"MONTHLY\",\n  \"contributionAmount\": \"500\",\n  \"startDate\": \"2020-01-01\"\n}",
@@ -1689,7 +1980,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/groups",
+            "url": {
+              "raw": "{{baseUrl}}/groups",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1700,7 +1999,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"PM Dec {{runId}}\",\n  \"maxMembers\": 5,\n  \"cycleInterval\": \"MONTHLY\",\n  \"contributionAmount\": \"10.555\",\n  \"startDate\": \"{{startDate}}\"\n}",
@@ -1735,7 +2033,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/groups",
+            "url": {
+              "raw": "{{baseUrl}}/groups",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1746,7 +2052,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"PM Officer {{runId}}\",\n  \"maxMembers\": 5,\n  \"cycleInterval\": \"MONTHLY\",\n  \"contributionAmount\": \"500\",\n  \"startDate\": \"{{startDate}}\"\n}",
@@ -1777,7 +2082,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/groups",
+            "url": {
+              "raw": "{{baseUrl}}/groups",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1787,8 +2100,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -1810,7 +2122,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/groups/{{groupId}}",
+            "url": {
+              "raw": "{{baseUrl}}/groups/{{groupId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups",
+                "{{groupId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1820,8 +2141,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -1848,7 +2168,16 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/groups/{{groupId}}",
+            "url": {
+              "raw": "{{baseUrl}}/groups/{{groupId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups",
+                "{{groupId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1859,7 +2188,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"name\": \"PM Group {{runId}} (edited)\",\n  \"maxMembers\": 2,\n  \"cycleInterval\": \"MONTHLY\",\n  \"contributionAmount\": \"500\",\n  \"startDate\": \"{{startDate}}\"\n}",
@@ -1900,7 +2228,16 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members/validate",
+            "url": {
+              "raw": "{{baseUrl}}/members/validate",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "validate"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1911,7 +2248,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"nationalId\": \"PM-A-{{runId}}\"\n}",
@@ -1948,7 +2284,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members",
+            "url": {
+              "raw": "{{baseUrl}}/members",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -1959,7 +2303,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"fullName\": \"PM Member A\",\n  \"nationalId\": \"PM-A-{{runId}}\",\n  \"phone\": \"{{phoneA}}\",\n  \"email\": \"pm.membera.{{runId}}@mailinator.com\",\n  \"address\": \"Merkato, Addis Ababa\",\n  \"dateOfBirth\": \"1990-05-15\",\n  \"account\": {\n    \"bankCode\": \"{{bankCode}}\",\n    \"accountNumber\": \"{{accountA}}\",\n    \"accountName\": \"PM Member A\"\n  },\n  \"groupIds\": [\n    \"{{groupIdNum}}\"\n  ],\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"{{memberTplHash}}\",\n  \"acknowledged\": true\n}",
@@ -1995,7 +2338,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members",
+            "url": {
+              "raw": "{{baseUrl}}/members",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2006,7 +2357,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"fullName\": \"PM Member B\",\n  \"nationalId\": \"PM-B-{{runId}}\",\n  \"phone\": \"{{phoneB}}\",\n  \"email\": \"pm.memberb.{{runId}}@mailinator.com\",\n  \"address\": \"Merkato, Addis Ababa\",\n  \"dateOfBirth\": \"1990-05-15\",\n  \"account\": {\n    \"bankCode\": \"{{bankCode}}\",\n    \"accountNumber\": \"{{accountB}}\",\n    \"accountName\": \"PM Member B\"\n  },\n  \"groupIds\": [\n    \"{{groupIdNum}}\"\n  ],\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"{{memberTplHash}}\",\n  \"acknowledged\": true\n}",
@@ -2041,7 +2391,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members",
+            "url": {
+              "raw": "{{baseUrl}}/members",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2052,7 +2410,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"fullName\": \"PM Member C\",\n  \"nationalId\": \"PM-A-{{runId}}\",\n  \"phone\": \"{{phoneC}}\",\n  \"email\": \"pm.dup.{{runId}}@mailinator.com\",\n  \"address\": \"Merkato, Addis Ababa\",\n  \"dateOfBirth\": \"1990-05-15\",\n  \"account\": {\n    \"bankCode\": \"{{bankCode}}\",\n    \"accountNumber\": \"{{accountC}}\",\n    \"accountName\": \"PM Member C\"\n  },\n  \"groupIds\": [\n    \"{{groupIdNum}}\"\n  ],\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"{{memberTplHash}}\",\n  \"acknowledged\": true\n}",
@@ -2088,7 +2445,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members",
+            "url": {
+              "raw": "{{baseUrl}}/members",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2099,7 +2464,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"fullName\": \"PM Member C\",\n  \"nationalId\": \"PM-C-{{runId}}\",\n  \"phone\": \"12345\",\n  \"email\": \"pm.memberc.{{runId}}@mailinator.com\",\n  \"address\": \"Merkato, Addis Ababa\",\n  \"dateOfBirth\": \"1990-05-15\",\n  \"account\": {\n    \"bankCode\": \"{{bankCode}}\",\n    \"accountNumber\": \"{{accountC}}\",\n    \"accountName\": \"PM Member C\"\n  },\n  \"groupIds\": [\n    \"{{groupIdNum}}\"\n  ],\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"{{memberTplHash}}\",\n  \"acknowledged\": true\n}",
@@ -2134,7 +2498,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members",
+            "url": {
+              "raw": "{{baseUrl}}/members",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2145,7 +2517,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"fullName\": \"PM Member C\",\n  \"nationalId\": \"PM-C-{{runId}}\",\n  \"phone\": \"{{phoneC}}\",\n  \"email\": \"pm.memberc.{{runId}}@mailinator.com\",\n  \"address\": \"Merkato, Addis Ababa\",\n  \"dateOfBirth\": \"1990-05-15\",\n  \"account\": {\n    \"bankCode\": \"{{bankCode}}\",\n    \"accountNumber\": \"{{accountC}}\",\n    \"accountName\": \"PM Member C\"\n  },\n  \"groupIds\": [\n    \"{{groupIdNum}}\"\n  ],\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\n  \"acknowledged\": true\n}",
@@ -2180,7 +2551,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members",
+            "url": {
+              "raw": "{{baseUrl}}/members",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2191,7 +2570,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"fullName\": \"PM Member C\",\n  \"nationalId\": \"PM-C-{{runId}}\",\n  \"phone\": \"{{phoneC}}\",\n  \"email\": \"pm.memberc.{{runId}}@mailinator.com\",\n  \"address\": \"Merkato, Addis Ababa\",\n  \"dateOfBirth\": \"1990-05-15\",\n  \"account\": {\n    \"bankCode\": \"{{bankCode}}\",\n    \"accountNumber\": \"{{accountC}}\",\n    \"accountName\": \"PM Member C\"\n  },\n  \"groupIds\": [\n    \"{{groupIdNum}}\"\n  ],\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"{{memberTplHash}}\",\n  \"acknowledged\": true\n}",
@@ -2222,7 +2600,21 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/members?q=PM Member",
+            "url": {
+              "raw": "{{baseUrl}}/members?q=PM Member",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "PM Member"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2232,8 +2624,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2256,7 +2647,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/members/{{memberAId}}",
+            "url": {
+              "raw": "{{baseUrl}}/members/{{memberAId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "{{memberAId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2266,8 +2666,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2293,7 +2692,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members/{{memberAId}}/contact",
+            "url": {
+              "raw": "{{baseUrl}}/members/{{memberAId}}/contact",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "{{memberAId}}",
+                "contact"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2304,7 +2713,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"phone\": \"{{phoneA}}\",\n  \"address\": \"Piassa, Addis Ababa\"\n}",
@@ -2339,7 +2747,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members/{{memberAId}}/payout-account",
+            "url": {
+              "raw": "{{baseUrl}}/members/{{memberAId}}/payout-account",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "{{memberAId}}",
+                "payout-account"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2350,7 +2768,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"bankCode\": \"{{bankCode}}\",\n  \"accountNumber\": \"{{accountC}}\",\n  \"accountName\": \"PM Member A\"\n}",
@@ -2385,7 +2802,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members/{{memberAId}}/photos",
+            "url": {
+              "raw": "{{baseUrl}}/members/{{memberAId}}/photos",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "{{memberAId}}",
+                "photos"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2396,7 +2823,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"photoDataUrl\": \"{{photoPng}}\"\n}",
@@ -2427,7 +2853,18 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/members/{{memberAId}}/photo/photo",
+            "url": {
+              "raw": "{{baseUrl}}/members/{{memberAId}}/photo/photo",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "{{memberAId}}",
+                "photo",
+                "photo"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2437,8 +2874,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2464,7 +2900,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members/{{memberAId}}/groups",
+            "url": {
+              "raw": "{{baseUrl}}/members/{{memberAId}}/groups",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "{{memberAId}}",
+                "groups"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2475,7 +2921,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"groupId\": \"{{group2Id}}\"\n}",
@@ -2510,7 +2955,19 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/members/{{memberAId}}/groups/{{group2Id}}/exit",
+            "url": {
+              "raw": "{{baseUrl}}/members/{{memberAId}}/groups/{{group2Id}}/exit",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "{{memberAId}}",
+                "groups",
+                "{{group2Id}}",
+                "exit"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2521,7 +2978,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"reason\": \"Postman test: member leaves group 2\",\n  \"confirm\": true\n}",
@@ -2558,11 +3014,19 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/login",
+            "url": {
+              "raw": "{{baseUrl}}/auth/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"username\": \"{{memberAUsername}}\",\n  \"password\": \"{{memberAPassword}}\"\n}",
@@ -2593,7 +3057,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/members/me",
+            "url": {
+              "raw": "{{baseUrl}}/members/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "me"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2603,8 +3076,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2625,7 +3097,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/members/{{memberBId}}",
+            "url": {
+              "raw": "{{baseUrl}}/members/{{memberBId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "{{memberBId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2635,8 +3116,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2657,7 +3137,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/members",
+            "url": {
+              "raw": "{{baseUrl}}/members",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2667,8 +3155,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -2700,7 +3187,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contracts/{{memberAId}}",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/{{memberAId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "{{memberAId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2710,8 +3206,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2732,7 +3227,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contracts/{{memberAId}}",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/{{memberAId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "{{memberAId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2742,8 +3246,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2764,7 +3267,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contracts/{{memberBId}}",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/{{memberBId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "{{memberBId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2774,8 +3286,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2797,7 +3308,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contracts/signatures/{{sigRef}}",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/signatures/{{sigRef}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "signatures",
+                "{{sigRef}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2807,8 +3328,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2834,7 +3354,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contracts/{{memberAId}}/sign",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/{{memberAId}}/sign",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "{{memberAId}}",
+                "sign"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2845,7 +3375,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"{{memberTplHash}}\"\n}",
@@ -2880,7 +3409,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contracts/{{memberAId}}/guarantor",
+            "url": {
+              "raw": "{{baseUrl}}/contracts/{{memberAId}}/guarantor",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contracts",
+                "{{memberAId}}",
+                "guarantor"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2891,7 +3430,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"fullName\": \"PM Guarantor\",\n  \"nationalId\": \"PM-G-{{runId}}\",\n  \"phone\": \"{{phoneC}}\",\n  \"address\": \"Merkato\",\n  \"dateOfBirth\": \"1980-01-01\",\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"{{guarantorTplHash}}\",\n  \"acknowledged\": true\n}",
@@ -2928,7 +3466,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/groups/{{groupId}}/start",
+            "url": {
+              "raw": "{{baseUrl}}/groups/{{groupId}}/start",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups",
+                "{{groupId}}",
+                "start"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2938,8 +3486,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2960,7 +3507,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/groups/{{groupId}}/start",
+            "url": {
+              "raw": "{{baseUrl}}/groups/{{groupId}}/start",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups",
+                "{{groupId}}",
+                "start"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -2970,8 +3527,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -2995,7 +3551,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/groups/{{groupId}}",
+            "url": {
+              "raw": "{{baseUrl}}/groups/{{groupId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups",
+                "{{groupId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3005,8 +3570,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3028,7 +3592,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/groups/{{groupId}}",
+            "url": {
+              "raw": "{{baseUrl}}/groups/{{groupId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups",
+                "{{groupId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3038,8 +3611,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3061,7 +3633,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/rounds/open",
+            "url": {
+              "raw": "{{baseUrl}}/rounds/open",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rounds",
+                "open"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3071,8 +3652,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3093,7 +3673,21 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/rounds?status=OPEN,COLLECTING,READY_FOR_DRAW",
+            "url": {
+              "raw": "{{baseUrl}}/rounds?status=OPEN,COLLECTING,READY_FOR_DRAW",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rounds"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "OPEN,COLLECTING,READY_FOR_DRAW"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3103,8 +3697,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3125,7 +3718,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/rounds/{{round1Id}}",
+            "url": {
+              "raw": "{{baseUrl}}/rounds/{{round1Id}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rounds",
+                "{{round1Id}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3135,8 +3737,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3157,7 +3758,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/rounds/{{round1Id}}/close",
+            "url": {
+              "raw": "{{baseUrl}}/rounds/{{round1Id}}/close",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rounds",
+                "{{round1Id}}",
+                "close"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3167,8 +3778,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3189,7 +3799,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/rounds/open",
+            "url": {
+              "raw": "{{baseUrl}}/rounds/open",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rounds",
+                "open"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3199,8 +3818,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -3234,7 +3852,16 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contributions/initiate",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/initiate",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "initiate"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3245,7 +3872,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"roundId\": \"{{round1Id}}\"\n}",
@@ -3276,7 +3902,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions/payments/{{txRef}}",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/payments/{{txRef}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "payments",
+                "{{txRef}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3286,8 +3922,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3308,7 +3943,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions/payments/pending",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/payments/pending",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "payments",
+                "pending"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3318,8 +3963,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3340,7 +3984,18 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/contributions/payments/{{txRef}}/reconcile",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/payments/{{txRef}}/reconcile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "payments",
+                "{{txRef}}",
+                "reconcile"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3350,8 +4005,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3382,7 +4036,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contributions",
+            "url": {
+              "raw": "{{baseUrl}}/contributions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3393,7 +4055,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"roundId\": \"{{round1Id}}\",\n  \"memberId\": \"{{memberBId}}\",\n  \"amount\": \"500\"\n}",
@@ -3428,7 +4089,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contributions",
+            "url": {
+              "raw": "{{baseUrl}}/contributions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3439,7 +4108,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"roundId\": \"{{round1Id}}\",\n  \"memberId\": \"{{memberBId}}\",\n  \"amount\": \"10.555\"\n}",
@@ -3474,7 +4142,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contributions",
+            "url": {
+              "raw": "{{baseUrl}}/contributions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3485,7 +4161,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"roundId\": \"{{round1Id}}\",\n  \"memberId\": \"{{memberBId}}\",\n  \"amount\": \"500\",\n  \"paymentDate\": \"2099-01-01\"\n}",
@@ -3520,7 +4195,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contributions",
+            "url": {
+              "raw": "{{baseUrl}}/contributions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3531,7 +4214,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"roundId\": \"{{round1Id}}\",\n  \"memberId\": \"{{memberBId}}\",\n  \"amount\": \"500\"\n}",
@@ -3562,7 +4244,21 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions?groupId={{groupId}}",
+            "url": {
+              "raw": "{{baseUrl}}/contributions?groupId={{groupId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions"
+              ],
+              "query": [
+                {
+                  "key": "groupId",
+                  "value": "{{groupId}}"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3572,8 +4268,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3595,7 +4290,25 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions?groupId={{groupId}}&format=csv",
+            "url": {
+              "raw": "{{baseUrl}}/contributions?groupId={{groupId}}&format=csv",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions"
+              ],
+              "query": [
+                {
+                  "key": "groupId",
+                  "value": "{{groupId}}"
+                },
+                {
+                  "key": "format",
+                  "value": "csv"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3605,8 +4318,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3628,7 +4340,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions",
+            "url": {
+              "raw": "{{baseUrl}}/contributions",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3638,8 +4358,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3660,7 +4379,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions/summary",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "summary"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3670,8 +4398,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3692,7 +4419,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions/summary/{{memberBId}}",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/summary/{{memberBId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "summary",
+                "{{memberBId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3702,8 +4439,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3724,7 +4460,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions/receipts/{{receiptNumber}}",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/receipts/{{receiptNumber}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "receipts",
+                "{{receiptNumber}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3734,8 +4480,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3757,7 +4502,18 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions/receipts/{{receiptNumber}}/pdf",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/receipts/{{receiptNumber}}/pdf",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "receipts",
+                "{{receiptNumber}}",
+                "pdf"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3767,8 +4523,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3789,7 +4544,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/contributions/receipts/{{receiptNumber}}",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/receipts/{{receiptNumber}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "receipts",
+                "{{receiptNumber}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3799,8 +4564,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3826,7 +4590,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contributions/{{contributionId}}/void",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/{{contributionId}}/void",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "{{contributionId}}",
+                "void"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3837,7 +4611,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"reason\": \"Postman test: wrong amount entered\"\n}",
@@ -3873,7 +4646,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contributions/{{contributionId}}/void",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/{{contributionId}}/void",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "{{contributionId}}",
+                "void"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -3884,7 +4667,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"reason\": \"Postman test: correcting a data-entry error\",\n  \"replacementAmount\": \"500\"\n}",
@@ -3930,11 +4712,19 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/webhooks/chapa",
+            "url": {
+              "raw": "{{baseUrl}}/webhooks/chapa",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "webhooks",
+                "chapa"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"event\": \"charge.success\",\n  \"tx_ref\": \"{{txRef}}\",\n  \"status\": \"success\",\n  \"amount\": \"500\"\n}",
@@ -3964,11 +4754,25 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/webhooks/chapa?trx_ref=hack",
+            "url": {
+              "raw": "{{baseUrl}}/webhooks/chapa?trx_ref=hack",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "webhooks",
+                "chapa"
+              ],
+              "query": [
+                {
+                  "key": "trx_ref",
+                  "value": "hack"
+                }
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -3990,11 +4794,29 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/webhooks/chapa?trx_ref={{txRef}}&status=success",
+            "url": {
+              "raw": "{{baseUrl}}/webhooks/chapa?trx_ref={{txRef}}&status=success",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "webhooks",
+                "chapa"
+              ],
+              "query": [
+                {
+                  "key": "trx_ref",
+                  "value": "{{txRef}}"
+                },
+                {
+                  "key": "status",
+                  "value": "success"
+                }
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -4021,7 +4843,22 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/votes/candidates?groupId={{groupId}}",
+            "url": {
+              "raw": "{{baseUrl}}/votes/candidates?groupId={{groupId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes",
+                "candidates"
+              ],
+              "query": [
+                {
+                  "key": "groupId",
+                  "value": "{{groupId}}"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4031,8 +4868,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4059,7 +4895,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/votes",
+            "url": {
+              "raw": "{{baseUrl}}/votes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4070,7 +4914,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"groupId\": \"{{groupId}}\",\n  \"nomineeMemberId\": \"{{memberBId}}\",\n  \"reason\": \"Postman test: member has a medical emergency\"\n}",
@@ -4105,7 +4948,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/votes",
+            "url": {
+              "raw": "{{baseUrl}}/votes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4116,7 +4967,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"groupId\": \"{{groupId}}\",\n  \"nomineeMemberId\": \"{{memberBId}}\",\n  \"reason\": \"Postman test: not allowed\"\n}",
@@ -4152,7 +5002,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/votes/{{voteId}}/ballot",
+            "url": {
+              "raw": "{{baseUrl}}/votes/{{voteId}}/ballot",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes",
+                "{{voteId}}",
+                "ballot"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4163,7 +5023,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"choice\": \"YES\"\n}",
@@ -4198,7 +5057,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/votes/{{voteId}}/ballot",
+            "url": {
+              "raw": "{{baseUrl}}/votes/{{voteId}}/ballot",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes",
+                "{{voteId}}",
+                "ballot"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4209,7 +5078,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{ \"choice\": \"NO\" }",
@@ -4244,7 +5112,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/votes/{{voteId}}/ballot",
+            "url": {
+              "raw": "{{baseUrl}}/votes/{{voteId}}/ballot",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes",
+                "{{voteId}}",
+                "ballot"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4255,7 +5133,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"choice\": \"MAYBE\"\n}",
@@ -4285,7 +5162,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/votes",
+            "url": {
+              "raw": "{{baseUrl}}/votes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4295,8 +5180,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4317,7 +5201,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/votes/{{voteId}}/ballots",
+            "url": {
+              "raw": "{{baseUrl}}/votes/{{voteId}}/ballots",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes",
+                "{{voteId}}",
+                "ballots"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4327,8 +5221,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4349,7 +5242,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/votes/{{voteId}}/cancel",
+            "url": {
+              "raw": "{{baseUrl}}/votes/{{voteId}}/cancel",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "votes",
+                "{{voteId}}",
+                "cancel"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4359,8 +5262,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -4387,7 +5289,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/lottery",
+            "url": {
+              "raw": "{{baseUrl}}/lottery",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4397,8 +5307,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4419,7 +5328,21 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/lottery?groupId={{groupId}}",
+            "url": {
+              "raw": "{{baseUrl}}/lottery?groupId={{groupId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery"
+              ],
+              "query": [
+                {
+                  "key": "groupId",
+                  "value": "{{groupId}}"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4429,8 +5352,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4451,7 +5373,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/lottery/{{round1Id}}/eligible",
+            "url": {
+              "raw": "{{baseUrl}}/lottery/{{round1Id}}/eligible",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery",
+                "{{round1Id}}",
+                "eligible"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4461,8 +5393,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4483,7 +5414,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+            "url": {
+              "raw": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery",
+                "{{round1Id}}",
+                "draw"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4493,8 +5434,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4515,11 +5455,20 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+            "url": {
+              "raw": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery",
+                "{{round1Id}}",
+                "draw"
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4545,11 +5494,20 @@
                 "value": "wrong-secret"
               }
             ],
-            "url": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+            "url": {
+              "raw": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery",
+                "{{round1Id}}",
+                "draw"
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4570,7 +5528,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+            "url": {
+              "raw": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery",
+                "{{round1Id}}",
+                "draw"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4580,8 +5548,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4602,7 +5569,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/lottery/{{round1Id}}/verify",
+            "url": {
+              "raw": "{{baseUrl}}/lottery/{{round1Id}}/verify",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery",
+                "{{round1Id}}",
+                "verify"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4612,8 +5589,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4639,7 +5615,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/rounds/{{round1Id}}/resolve",
+            "url": {
+              "raw": "{{baseUrl}}/rounds/{{round1Id}}/resolve",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rounds",
+                "{{round1Id}}",
+                "resolve"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4650,7 +5636,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"Postman test resolution\"\n}",
@@ -4680,7 +5665,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+            "url": {
+              "raw": "{{baseUrl}}/lottery/{{round1Id}}/draw",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "lottery",
+                "{{round1Id}}",
+                "draw"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4690,8 +5685,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -4718,7 +5712,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/payouts/queue",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/queue",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "queue"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4728,8 +5731,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4750,7 +5752,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/payouts",
+            "url": {
+              "raw": "{{baseUrl}}/payouts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4760,8 +5770,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4782,7 +5791,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/payouts",
+            "url": {
+              "raw": "{{baseUrl}}/payouts",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4792,8 +5809,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4814,7 +5830,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/payouts/999999999",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4824,8 +5849,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -4851,7 +5875,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/payouts/999999999/approve",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/approve",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "approve"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4862,7 +5896,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"method\": \"CASH\"\n}",
@@ -4897,7 +5930,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/payouts/999999999/approve",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/approve",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "approve"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4908,7 +5951,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"method\": \"BITCOIN\"\n}",
@@ -4943,7 +5985,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/payouts/999999999/approve",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/approve",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "approve"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -4954,7 +6006,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"method\": \"CASH\"\n}",
@@ -4989,7 +6040,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/payouts/999999999/reject",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/reject",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "reject"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5000,7 +6061,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"reason\": \"no\"\n}",
@@ -5035,7 +6095,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/payouts/999999999/reject",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/reject",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "reject"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5046,7 +6116,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"reason\": \"Postman test rejection\"\n}",
@@ -5076,7 +6145,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/payouts/999999999/reopen",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/reopen",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "reopen"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5086,8 +6165,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5108,7 +6186,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/payouts/999999999/retry",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/retry",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "retry"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5118,8 +6206,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5140,7 +6227,17 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/payouts/999999999/switch-to-cash",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/switch-to-cash",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "switch-to-cash"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5150,8 +6247,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5177,7 +6273,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/payouts/999999999/disbursed",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/999999999/disbursed",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "999999999",
+                "disbursed"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5188,7 +6294,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"note\": \"Postman test cash handover\"\n}",
@@ -5225,7 +6330,22 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/blacklist/check?nationalId=PM-B-{{runId}}",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/check?nationalId=PM-B-{{runId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "check"
+              ],
+              "query": [
+                {
+                  "key": "nationalId",
+                  "value": "PM-B-{{runId}}"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5235,8 +6355,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5262,7 +6381,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/blacklist/members/{{memberBId}}",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/members/{{memberBId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "members",
+                "{{memberBId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5273,7 +6402,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"short\"\n}",
@@ -5309,7 +6437,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/blacklist/members/{{memberBId}}",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/members/{{memberBId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "members",
+                "{{memberBId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5320,7 +6458,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"Postman test: manual blacklist entry\"\n}",
@@ -5351,7 +6488,22 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/blacklist/check?nationalId=PM-B-{{runId}}",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/check?nationalId=PM-B-{{runId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "check"
+              ],
+              "query": [
+                {
+                  "key": "nationalId",
+                  "value": "PM-B-{{runId}}"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5361,8 +6513,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5388,7 +6539,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/blacklist/members/{{memberBId}}",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/members/{{memberBId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "members",
+                "{{memberBId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5399,7 +6560,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"Postman test: duplicate entry\"\n}",
@@ -5429,7 +6589,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/blacklist",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5439,8 +6607,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5461,7 +6628,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/blacklist/flagged",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/flagged",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "flagged"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5471,8 +6647,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5498,7 +6673,18 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/blacklist/flagged/{{memberAId}}/confirm",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/flagged/{{memberAId}}/confirm",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "flagged",
+                "{{memberAId}}",
+                "confirm"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5509,7 +6695,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"Postman test: confirm flag\"\n}",
@@ -5544,7 +6729,18 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/blacklist/flagged/{{memberAId}}/dismiss",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/flagged/{{memberAId}}/dismiss",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "flagged",
+                "{{memberAId}}",
+                "dismiss"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5555,7 +6751,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"Postman test: dismiss flag\"\n}",
@@ -5590,7 +6785,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/blacklist/members/{{memberAId}}",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/members/{{memberAId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "members",
+                "{{memberAId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5601,7 +6806,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"Postman test: not allowed\"\n}",
@@ -5636,7 +6840,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/blacklist/{{blacklistId}}/clear",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/{{blacklistId}}/clear",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "{{blacklistId}}",
+                "clear"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5647,7 +6861,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"Postman test: cleared after review\"\n}",
@@ -5682,7 +6895,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/blacklist/{{blacklistId}}/clear",
+            "url": {
+              "raw": "{{baseUrl}}/blacklist/{{blacklistId}}/clear",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "blacklist",
+                "{{blacklistId}}",
+                "clear"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5693,7 +6916,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"comment\": \"Postman test: cleared after review\"\n}",
@@ -5736,7 +6958,16 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/registrations/invites",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/invites",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "invites"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5747,7 +6978,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"groupId\": \"\",\n  \"note\": \"Postman invite\",\n  \"days\": 3\n}",
@@ -5783,7 +7013,16 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/registrations/invites",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/invites",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "invites"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5794,7 +7033,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"note\": \"Postman invite 2\"\n}",
@@ -5829,7 +7067,16 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/registrations/invites",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/invites",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "invites"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5840,7 +7087,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"days\": 90\n}",
@@ -5870,7 +7116,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/invites",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/invites",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "invites"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -5880,8 +7135,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5902,11 +7156,20 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/public/{{inviteToken}}",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/public/{{inviteToken}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "public",
+                "{{inviteToken}}"
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5927,11 +7190,20 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/public/notatoken",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/public/notatoken",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "public",
+                "notatoken"
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -5958,11 +7230,21 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/registrations/public/{{inviteToken}}/verify-account",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/public/{{inviteToken}}/verify-account",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "public",
+                "{{inviteToken}}",
+                "verify-account"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"bankCode\": \"{{bankCode}}\",\n  \"accountNumber\": \"{{accountC}}\",\n  \"accountName\": \"PM Applicant C\"\n}",
@@ -5998,11 +7280,19 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/registrations/public",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/public",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "public"
+              ]
+            },
             "auth": {
               "type": "noauth"
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"token\": \"{{inviteToken}}\",\n  \"fullName\": \"PM Applicant C\",\n  \"nationalId\": \"PM-C-{{runId}}\",\n  \"phone\": \"{{phoneC}}\",\n  \"email\": \"pm.applicant.{{runId}}@mailinator.com\",\n  \"address\": \"Bole, Addis Ababa\",\n  \"dateOfBirth\": \"1992-03-10\",\n  \"account\": {\n    \"bankCode\": \"{{bankCode}}\",\n    \"accountNumber\": \"{{accountC}}\",\n    \"accountName\": \"PM Applicant C\"\n  },\n  \"password\": \"Applicant123\",\n  \"photoDataUrl\": \"{{photoPng}}\",\n  \"idPhotoDataUrl\": \"{{photoPng}}\",\n  \"signatureDataUrl\": \"{{sigPng}}\",\n  \"textHash\": \"{{memberTplHash}}\",\n  \"acknowledged\": true\n}",
@@ -6032,11 +7322,20 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/public/{{inviteToken}}",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/public/{{inviteToken}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "public",
+                "{{inviteToken}}"
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6057,7 +7356,22 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/applications?status=PENDING",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/applications?status=PENDING",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "applications"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "PENDING"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6067,8 +7381,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6090,7 +7403,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/applications/pending-count",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/applications/pending-count",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "applications",
+                "pending-count"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6100,8 +7423,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6122,7 +7444,17 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/applications/{{applicationId}}",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/applications/{{applicationId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "applications",
+                "{{applicationId}}"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6132,8 +7464,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6155,7 +7486,19 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/applications/{{applicationId}}/files/signature",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/applications/{{applicationId}}/files/signature",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "applications",
+                "{{applicationId}}",
+                "files",
+                "signature"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6165,8 +7508,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6187,7 +7529,19 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/applications/{{applicationId}}/files/id",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/applications/{{applicationId}}/files/id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "applications",
+                "{{applicationId}}",
+                "files",
+                "id"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6197,8 +7551,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6220,7 +7573,18 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/registrations/applications/{{applicationId}}/approve",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/applications/{{applicationId}}/approve",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "applications",
+                "{{applicationId}}",
+                "approve"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6230,8 +7594,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6257,7 +7620,18 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/registrations/applications/{{applicationId}}/reject",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/applications/{{applicationId}}/reject",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "applications",
+                "{{applicationId}}",
+                "reject"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6268,7 +7642,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"reason\": \"Postman test rejection\"\n}",
@@ -6298,7 +7671,18 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/registrations/invites/{{invite2Id}}/revoke",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/invites/{{invite2Id}}/revoke",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "invites",
+                "{{invite2Id}}",
+                "revoke"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6308,8 +7692,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6330,11 +7713,20 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/public/{{invite2Token}}",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/public/{{invite2Token}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "public",
+                "{{invite2Token}}"
+              ]
+            },
             "auth": {
               "type": "noauth"
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6355,7 +7747,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/registrations/invites",
+            "url": {
+              "raw": "{{baseUrl}}/registrations/invites",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "registrations",
+                "invites"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6365,8 +7766,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -6394,7 +7794,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/dashboard",
+            "url": {
+              "raw": "{{baseUrl}}/reports/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "dashboard"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6404,8 +7813,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6426,7 +7834,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/dashboard",
+            "url": {
+              "raw": "{{baseUrl}}/reports/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "dashboard"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6436,8 +7853,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6458,7 +7874,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/dashboard",
+            "url": {
+              "raw": "{{baseUrl}}/reports/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "dashboard"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6468,8 +7893,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6490,7 +7914,18 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/group/{{groupId}}/summary",
+            "url": {
+              "raw": "{{baseUrl}}/reports/group/{{groupId}}/summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "group",
+                "{{groupId}}",
+                "summary"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6500,8 +7935,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6523,7 +7957,24 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/group/{{groupId}}/summary?format=pdf",
+            "url": {
+              "raw": "{{baseUrl}}/reports/group/{{groupId}}/summary?format=pdf",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "group",
+                "{{groupId}}",
+                "summary"
+              ],
+              "query": [
+                {
+                  "key": "format",
+                  "value": "pdf"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6533,8 +7984,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6555,7 +8005,27 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/chapa/transactions?from={{today}}&to={{today}}",
+            "url": {
+              "raw": "{{baseUrl}}/reports/chapa/transactions?from={{today}}&to={{today}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "chapa",
+                "transactions"
+              ],
+              "query": [
+                {
+                  "key": "from",
+                  "value": "{{today}}"
+                },
+                {
+                  "key": "to",
+                  "value": "{{today}}"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6565,8 +8035,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6587,7 +8056,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/member-status",
+            "url": {
+              "raw": "{{baseUrl}}/reports/member-status",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "member-status"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6597,8 +8075,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6620,7 +8097,22 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/member-status?format=csv",
+            "url": {
+              "raw": "{{baseUrl}}/reports/member-status?format=csv",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "member-status"
+              ],
+              "query": [
+                {
+                  "key": "format",
+                  "value": "csv"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6630,8 +8122,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6652,7 +8143,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/lottery-log",
+            "url": {
+              "raw": "{{baseUrl}}/reports/lottery-log",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "lottery-log"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6662,8 +8162,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6684,7 +8183,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/payout-history",
+            "url": {
+              "raw": "{{baseUrl}}/reports/payout-history",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "payout-history"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6694,8 +8202,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6716,7 +8223,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/group-summary",
+            "url": {
+              "raw": "{{baseUrl}}/reports/group-summary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "group-summary"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6726,8 +8242,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6748,7 +8263,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/does-not-exist",
+            "url": {
+              "raw": "{{baseUrl}}/reports/does-not-exist",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "does-not-exist"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6758,8 +8282,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6780,7 +8303,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/reports/dashboard",
+            "url": {
+              "raw": "{{baseUrl}}/reports/dashboard",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "reports",
+                "dashboard"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6790,8 +8322,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -6818,7 +8349,21 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/audit?pageSize=20",
+            "url": {
+              "raw": "{{baseUrl}}/audit?pageSize=20",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit"
+              ],
+              "query": [
+                {
+                  "key": "pageSize",
+                  "value": "20"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6828,8 +8373,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6851,7 +8395,25 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/audit?action=USER_CREATED&from={{today}}",
+            "url": {
+              "raw": "{{baseUrl}}/audit?action=USER_CREATED&from={{today}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit"
+              ],
+              "query": [
+                {
+                  "key": "action",
+                  "value": "USER_CREATED"
+                },
+                {
+                  "key": "from",
+                  "value": "{{today}}"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6861,8 +8423,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6884,7 +8445,25 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/audit?format=csv&pageSize=50",
+            "url": {
+              "raw": "{{baseUrl}}/audit?format=csv&pageSize=50",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit"
+              ],
+              "query": [
+                {
+                  "key": "format",
+                  "value": "csv"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "50"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6894,8 +8473,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6916,7 +8494,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/audit/facets",
+            "url": {
+              "raw": "{{baseUrl}}/audit/facets",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit",
+                "facets"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6926,8 +8513,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6948,7 +8534,21 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/audit?outcome=MAYBE",
+            "url": {
+              "raw": "{{baseUrl}}/audit?outcome=MAYBE",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit"
+              ],
+              "query": [
+                {
+                  "key": "outcome",
+                  "value": "MAYBE"
+                }
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6958,8 +8558,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -6980,7 +8579,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/audit",
+            "url": {
+              "raw": "{{baseUrl}}/audit",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "audit"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -6990,8 +8597,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -7021,7 +8627,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/system/settings",
+            "url": {
+              "raw": "{{baseUrl}}/system/settings",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "settings"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7031,8 +8646,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7058,7 +8672,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/system/settings/grace_period_days",
+            "url": {
+              "raw": "{{baseUrl}}/system/settings/grace_period_days",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "settings",
+                "grace_period_days"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7069,7 +8693,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"value\": \"{{graceDays}}\"\n}",
@@ -7104,7 +8727,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/system/settings/grace_period_days",
+            "url": {
+              "raw": "{{baseUrl}}/system/settings/grace_period_days",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "settings",
+                "grace_period_days"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7115,7 +8748,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"value\": \"999\"\n}",
@@ -7150,7 +8782,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/system/settings/jwt_secret",
+            "url": {
+              "raw": "{{baseUrl}}/system/settings/jwt_secret",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "settings",
+                "jwt_secret"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7161,7 +8803,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"value\": \"x\"\n}",
@@ -7196,7 +8837,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/system/settings/grace_period_days",
+            "url": {
+              "raw": "{{baseUrl}}/system/settings/grace_period_days",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "settings",
+                "grace_period_days"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7207,7 +8858,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"value\": \"3\"\n}",
@@ -7238,7 +8888,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/system/jobs",
+            "url": {
+              "raw": "{{baseUrl}}/system/jobs",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "jobs"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7248,8 +8907,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7270,7 +8928,18 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/system/jobs/housekeeping/run",
+            "url": {
+              "raw": "{{baseUrl}}/system/jobs/housekeeping/run",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "jobs",
+                "housekeeping",
+                "run"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7280,8 +8949,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7302,7 +8970,18 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/system/jobs/nope/run",
+            "url": {
+              "raw": "{{baseUrl}}/system/jobs/nope/run",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "jobs",
+                "nope",
+                "run"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7312,8 +8991,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]
@@ -7340,7 +9018,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/members/abc",
+            "url": {
+              "raw": "{{baseUrl}}/members/abc",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "members",
+                "abc"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7350,8 +9037,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7372,7 +9058,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/groups/abc",
+            "url": {
+              "raw": "{{baseUrl}}/groups/abc",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups",
+                "abc"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7382,8 +9077,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7404,7 +9098,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/rounds/abc",
+            "url": {
+              "raw": "{{baseUrl}}/rounds/abc",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "rounds",
+                "abc"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7414,8 +9117,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7436,7 +9138,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/payouts/abc",
+            "url": {
+              "raw": "{{baseUrl}}/payouts/abc",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "payouts",
+                "abc"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7446,8 +9157,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7473,7 +9183,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/contributions/abc/void",
+            "url": {
+              "raw": "{{baseUrl}}/contributions/abc/void",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "contributions",
+                "abc",
+                "void"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7484,7 +9204,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"reason\": \"Postman test: invalid id handling\"\n}",
@@ -7515,7 +9234,15 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/does-not-exist",
+            "url": {
+              "raw": "{{baseUrl}}/does-not-exist",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "does-not-exist"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7525,8 +9252,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7552,7 +9278,15 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/groups",
+            "url": {
+              "raw": "{{baseUrl}}/groups",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "groups"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7563,7 +9297,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{ \"name\": ",
@@ -7604,7 +9337,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/password/change",
+            "url": {
+              "raw": "{{baseUrl}}/auth/password/change",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "password",
+                "change"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7615,7 +9358,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"currentPassword\": \"WrongPass999\",\n  \"newPassword\": \"NewAudit12345\"\n}",
@@ -7650,7 +9392,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/password/change",
+            "url": {
+              "raw": "{{baseUrl}}/auth/password/change",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "password",
+                "change"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7661,7 +9413,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"currentPassword\": \"{{staffPassword}}\",\n  \"newPassword\": \"abcdefgh\"\n}",
@@ -7696,7 +9447,17 @@
                 "value": "application/json"
               }
             ],
-            "url": "{{baseUrl}}/auth/password/change",
+            "url": {
+              "raw": "{{baseUrl}}/auth/password/change",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "password",
+                "change"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7707,7 +9468,6 @@
                 }
               ]
             },
-            "description": "",
             "body": {
               "mode": "raw",
               "raw": "{\n  \"currentPassword\": \"{{staffPassword}}\",\n  \"newPassword\": \"NewAudit12345\"\n}",
@@ -7737,7 +9497,16 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/auth/logout",
+            "url": {
+              "raw": "{{baseUrl}}/auth/logout",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "logout"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7747,8 +9516,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7769,7 +9537,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/auth/me",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7779,8 +9556,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7801,7 +9577,16 @@
           "request": {
             "method": "POST",
             "header": [],
-            "url": "{{baseUrl}}/auth/logout",
+            "url": {
+              "raw": "{{baseUrl}}/auth/logout",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "logout"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7811,8 +9596,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         },
         {
@@ -7833,7 +9617,16 @@
           "request": {
             "method": "GET",
             "header": [],
-            "url": "{{baseUrl}}/auth/me",
+            "url": {
+              "raw": "{{baseUrl}}/auth/me",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            },
             "auth": {
               "type": "bearer",
               "bearer": [
@@ -7843,8 +9636,7 @@
                   "type": "string"
                 }
               ]
-            },
-            "description": ""
+            }
           }
         }
       ]

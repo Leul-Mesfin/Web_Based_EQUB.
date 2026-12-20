@@ -155,7 +155,7 @@ async function register(input, ctx) {
 
 You are now registered as an Ekub member (member number ${memberCode(memberId)}).
 `
-        + `Sign in at ${config().publicBaseUrl}/login.html with your email address ${email} and the temporary password the Record Officer gave you, then change it.
+        + `Sign in at ${config().publicBaseUrl}/login with your email address ${email} and the temporary password the Record Officer gave you, then change it.
 
 `
         + 'You will receive emails about your due payments, penalties, lottery results and payouts.', conn);

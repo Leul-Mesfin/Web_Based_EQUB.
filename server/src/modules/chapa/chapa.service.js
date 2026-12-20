@@ -115,10 +115,10 @@ function chapaText(s, max) {
 }
 
 async function initializePayment({ txRef, amountSantim, email, fullName, phone, title }) {
-  const returnUrl = `${config().publicBaseUrl}/member/payment-status.html?tx_ref=${encodeURIComponent(txRef)}`;
+  const returnUrl = `${config().publicBaseUrl}/member/payment-status?tx_ref=${encodeURIComponent(txRef)}`;
   if (isSim()) {
     await repo.log({ direction: 'OUTBOUND', operation: 'INITIALIZE', reference: txRef, httpStatus: 200, outcome: 'success', amount: amountSantim });
-    return { checkoutUrl: `${config().publicBaseUrl}/chapa-sandbox/checkout.html?tx_ref=${encodeURIComponent(txRef)}`, returnUrl };
+    return { checkoutUrl: `${config().publicBaseUrl}/chapa-sandbox/checkout?tx_ref=${encodeURIComponent(txRef)}`, returnUrl };
   }
   const [first, ...rest] = String(fullName).trim().split(/\s+/);
   const body = {
@@ -257,7 +257,7 @@ async function simCheckoutInfo(txRef) {
   return {
     txRef: p.chapa_tx_ref, amount: p.amount, status: p.status, payer: p.full_name,
     description: `${p.group_name} - Round ${p.round_number}`,
-    returnUrl: `${config().publicBaseUrl}/member/payment-status.html?tx_ref=${encodeURIComponent(txRef)}`,
+    returnUrl: `${config().publicBaseUrl}/member/payment-status?tx_ref=${encodeURIComponent(txRef)}`,
   };
 }
 
